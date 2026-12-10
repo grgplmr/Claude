@@ -18,8 +18,9 @@ Phase 0 (audit, accès) et phase 1 (contexte) : terminées dans la mesure des so
 | Blocage | Cause constatée | Ce qu'il faut |
 |---|---|---|
 | Autorisation de déploiement | Non donnée | Accord explicite du propriétaire sur le périmètre (voir ci-dessous) |
-| Accès WordPress / SSH / SFTP | Aucune variable WP_*, SSH_*, SFTP_* dans l'environnement ; aucune clé SSH ; outils ssh, sftp, rsync, lftp, wp-cli absents du conteneur | Fournir les accès par un mécanisme sécurisé (credential de l'environnement) et décider si le déploiement part de ce conteneur ou d'une machine locale |
-| Logo officiel | Aucun fichier dans le dépôt ni dans Notion (pages vides) | Fichier SVG/PNG du logo retenu, et ses variantes |
+| Accès WordPress API | RÉSOLU en lecture : mot de passe d'application valide (compte administrateur, id 1), testé le 10/12/2026 sur l'API REST en HTTPS, lecture seule. Secret non stocké dans le dépôt | Révoquer ou régénérer le mot de passe à la fin du projet (il a été transmis dans la conversation) |
+| Accès SSH / SFTP / WP-CLI | Aucune variable SSH_*, SFTP_*, aucune clé SSH ; outils ssh, sftp, rsync, lftp, wp-cli absents du conteneur | L'API REST ne permet pas d'envoyer les fichiers d'un thème personnalisé (seulement des extensions du répertoire officiel). Il faut SFTP/SSH, ou un téléversement du thème par l'administration WordPress |
+| Logo officiel | Image reçue dans la conversation (10/12/2026) mais pas de fichier sur disque : je ne peux pas l'enregistrer depuis le chat | Envoyer le fichier d'origine (PNG haute définition, idéalement avec fond transparent) à placer dans assets/logo/, et si possible une variante horizontale ou compacte |
 | Textes éditoriaux | Aucun texte validé | Texte "Notre histoire" et validation du ton |
 | Mentions légales | Éditeur, contact, adresse non fournis | Informations de l'éditeur |
 | Marque | Disponibilité juridique non confirmée (EUIPO, classes) | Décision du propriétaire sur la publication publique |

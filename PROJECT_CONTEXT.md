@@ -21,11 +21,21 @@ Source Notion : base "ADN Pied-Noir - Suivi du projet" (25 lignes, aucune sous-p
 - Thème actif détecté : "ipsum". Extensions détectées dans le HTML : cookieadmin, cookieadmin-pro.
 - /wp-json/ répond 404 ; l'API REST répond via ?rest_route=/ (permaliens simples).
 - robots.txt, sitemap.xml et wp-sitemap.xml : 404.
+- Audit API (compte administrateur, lecture seule) : thèmes ipsum (actif), twentytwentyfive, twentytwentyfour, twentytwentythree ; extensions cookieadmin et cookieadmin-pro (actives, v1.2.7) ; 1 page, 1 article, 0 média, 1 utilisateur ; langue fr_FR ; accueil = derniers articles (aucune page d'accueil statique).
 - Conclusion : site pratiquement vide, rien d'évident à préserver, à confirmer par audit admin (utilisateurs, extensions, réglages).
 
 ## Contradictions et écarts à trancher
 
-1. Palette : la consigne du projet fixe 6 couleurs contractuelles. Notion en valide 7 (ajout du rose #C51B4D, que docs/site-vitrine-plan.md reprend aussi). Position retenue : les 6 couleurs sont contractuelles, le rose #C51B4D n'est pas utilisé tant que le propriétaire ne confirme pas.
+1. Palette : la consigne du projet fixe 6 couleurs contractuelles. Notion en valide 7 (ajout du rose #C51B4D, que docs/site-vitrine-plan.md reprend aussi). Le logo reçu le 10/12/2026 montre ce rose : c'est celui des fleurs de bougainvillier. Position retenue : les 6 couleurs structurent le site ; le rose n'est utilisé qu'en accent ponctuel, à confirmer par le propriétaire.
+
+## Logo officiel reçu (analyse visuelle du 10/12/2026)
+
+- Format : image carrée raster, style aquarelle, fond crème proche de #FAF4E7. Pas de fichier disponible sur disque à ce jour.
+- Composition : de gauche à droite, une maison blanche à toit de tuiles terracotta, volets bleus et bougainvillier rose ; trois silhouettes de générations (homme à casquette plate, femme au chignon, enfant) en dégradé terracotta vers ocre ; une baie avec une ville à flanc de colline surmontée d'une église, mer bleue et soleil couchant ; un grand arc doré au-dessus.
+- Texte : "ADN" en terracotta et "Pied-Noir" en brun profond, serif italique à fort contraste ; filet courbe brun-orangé ; signature italique "Les racines en héritage" ; en bas, branches d'olivier avec olives et racines.
+- Symbolique : transmission entre générations, maison, Méditerranée, racines.
+- Écart avec Notion : le logotype est un serif italique, proche de Cormorant Garamond ; Montserrat et Lobster ne figurent pas dans le logo.
+- Limites techniques : logo très détaillé et carré, donc illisible à petite taille dans un en-tête. Il faut soit une variante horizontale ou compacte fournie par le propriétaire, soit un recadrage du seul emblème, sans redessiner ni déformer le logo.
 2. Calendrier : Notion classe "Créer un site WordPress" en priorité basse, "boutique reportée". Le dépôt (même date) décide de démarrer une vitrine. Position retenue : la vitrine est dans le périmètre, pas la boutique.
 3. Les mentions "ADN Pied-Noir" et textes de marque : le plan du dépôt recommande la prudence avant publication publique tant que la disponibilité de la marque n'est pas vérifiée.
 
