@@ -1,0 +1,48 @@
+{
+ "source": "DataForSEO labs keyword_suggestions, filtre regex termes marchands/humour, FR",
+ "date": "2026-12-10",
+ "queries": {
+  "pieds noirs + (shirt|mug|cadeau|sweat|casquette|polo|tablier|autocollant|sticker|affiche|porte)": [
+   [
+    "autocollant pieds noirs",
+    10,
+    "transactional"
+   ]
+  ],
+  "pied noir + (shirt|mug|cadeau|...|fier|humour|blague|proverbe|citation)": [
+   [
+    "humour pied noir",
+    20
+   ],
+   [
+    "blagues pied noir",
+    20
+   ],
+   [
+    "blague pied noir",
+    20
+   ],
+   [
+    "humour pied-noir",
+    20
+   ],
+   [
+    "blague pied-noir",
+    20
+   ],
+   [
+    "proverbe pied noir",
+    10
+   ],
+   [
+    "proverbe pied-noir",
+    10
+   ],
+   [
+    "pied noir humour",
+    10
+   ]
+  ]
+ },
+ "conclusion": "Aucune requête marchande (t-shirt, mug, sweat, casquette) avec volume Google FR. Seul signal marchand: autocollant pieds noirs (10)."
+}

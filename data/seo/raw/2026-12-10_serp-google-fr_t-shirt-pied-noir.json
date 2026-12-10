@@ -1,0 +1,63 @@
+{
+ "source": "DataForSEO serp_organic_live_advanced",
+ "date": "2026-12-10",
+ "keyword": "t shirt pied noir",
+ "location": "France",
+ "language": "fr",
+ "note": "Résumé manuel. SERP peu organique : images, shopping, magasins. Pas de volume ni de ventes.",
+ "observed": [
+  {
+   "type": "images",
+   "title": "pieds noirs fier de l'être T-Shirt",
+   "url": "https://www.amazon.fr/pieds-noirs-fier-l%C3%AAtre-T-Shirt/dp/B09TQ57DQK",
+   "platform": "Amazon.fr"
+  },
+  {
+   "type": "images",
+   "title": "fier de mes racines pieds noirs T-Shirt",
+   "url": "https://www.amazon.fr/fier-racines-pieds-noirs-T-Shirt/dp/B09V1PY3KC",
+   "platform": "Amazon.fr"
+  },
+  {
+   "type": "images",
+   "title": "Tee shirt pieds noirs",
+   "url": "https://www.soflock.com/t-shirts-pays-departements/101-49613-tee-shirt-pieds-noirs.html",
+   "platform": "soflock.com"
+  },
+  {
+   "type": "images",
+   "title": "T-shirt Pied-Noir Jack / Fier De Mes Racines Pieds Noirs / Pieds Noirs Fier De L'être Haut De Gamme",
+   "url": "https://cadeauxyz.com",
+   "platform": "cadeauxyz.com"
+  },
+  {
+   "type": "images",
+   "title": "C'est un truc de pied noir / Je suis pieds-noirs gueule",
+   "url": "https://ici-la.co",
+   "platform": "ici-la.co"
+  },
+  {
+   "type": "images",
+   "title": "Empreinte de pied noir (hors sujet)",
+   "url": "https://www.spreadshirt.fr",
+   "platform": "Spreadshirt"
+  },
+  {
+   "type": "organic",
+   "title": "pied noir (casquette 20,99 USD)",
+   "url": "https://piedsnoirs-boutique.fr/pied-noir",
+   "platform": "piedsnoirs-boutique.fr"
+  },
+  {
+   "type": "social",
+   "title": "Nouveau t-shirt Pieds noirs, une identité inscrite dans notre ADN",
+   "platform": "Facebook piedsnoirsboutique"
+  }
+ ],
+ "parasites": [
+  "Getty (photos)",
+  "YouTube",
+  "Footshop",
+  "Spreadshopping génériques"
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "source": "DataForSEO labs keyword_suggestions seed 'pataouète', FR, volume>0",
+ "date": "2026-12-10",
+ "total_count": 18,
+ "columns": [
+  "keyword",
+  "search_volume",
+  "cpc",
+  "main_intent"
+ ],
+ "rows": [
+  [
+   "pataouète",
+   260,
+   null,
+   "informational"
+  ],
+  [
+   "expressions pataouète",
+   170,
+   null,
+   "informational"
+  ],
+  [
+   "pataouète dictionnaire",
+   50,
+   0.27,
+   "informational"
+  ],
+  [
+   "dictionnaire pataouète",
+   50,
+   0.27,
+   "informational"
+  ],
+  [
+   "le cid en pataouète",
+   50,
+   0.26,
+   "informational"
+  ],
+  [
+   "pataouète exemple",
+   40,
+   null,
+   "informational"
+  ],
+  [
+   "pataouète définition",
+   40,
+   null,
+   "informational"
+  ],
+  [
+   "le pataouète en arabe",
+   30,
+   null,
+   "informational"
+  ],
+  [
+   "le pataouète",
+   20,
+   null,
+   "informational"
+  ],
+  [
+   "le parler pataouète",
+   10,
+   null,
+   "informational"
+  ],
+  [
+   "le roro dictionnaire pataouète de langue pied noir",
+   10,
+   null,
+   "informational"
+  ],
+  [
+   "le roro dictionnaire pataouète de langue pied-noir",
+   10,
+   null,
+   "informational"
+  ],
+  [
+   "monarchie pataouète",
+   10,
+   null,
+   "informational"
+  ],
+  [
+   "pataouète mots",
+   10,
+   null,
+   "informational"
+  ],
+  [
+   "pataouète wikipédia",
+   10,
+   null,
+   "navigational"
+  ],
+  [
+   "dictionnaire pataouète en ligne",
+   10,
+   null,
+   "informational"
+  ],
+  [
+   "sabir et pataouète",
+   10,
+   null,
+   "informational"
+  ],
+  [
+   "pataouète definition",
+   10,
+   null,
+   "informational"
+  ]
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "source": "DataForSEO labs amazon_bulk_search_volume",
+ "date": "2026-12-10",
+ "location": "France",
+ "language": "fr",
+ "note": "Localisation France acceptée par cet endpoint (volumes Amazon FR). Les mots-clés absents = pas de donnée.",
+ "with_volume": {
+  "t shirt vintage": 224,
+  "t shirt humour": 112,
+  "mug humour": 112,
+  "cadeau grand père": 74,
+  "t shirt algérie": 74,
+  "t shirt papy": 37,
+  "mug famille": 37,
+  "pieds noirs": 1084,
+  "pied noir": 1047
+ },
+ "no_data": [
+  "t shirt pied noir",
+  "tee shirt pied noir",
+  "mug pied noir",
+  "sweat pied noir",
+  "casquette pied noir",
+  "cadeau pied noir",
+  "t shirt pieds noirs",
+  "pieds noirs fier de l'être",
+  "fier de mes racines pieds noirs",
+  "fier d'être pied noir",
+  "t shirt oran",
+  "t shirt méditerranée",
+  "t shirt racines",
+  "t shirt fier de mes origines",
+  "mug cadeau grand mère",
+  "cadeau famille origine"
+ ]
+}
