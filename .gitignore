@@ -1,0 +1,6 @@
+.tmp/
+.env
+*.sql
+*.sql.gz
+node_modules/
+wp-local/
