@@ -52,3 +52,11 @@ Source Notion : base "ADN Pied-Noir - Suivi du projet" (25 lignes, aucune sous-p
 
 - Public : personnes d'origine pied-noire et leurs descendants, curieux de culture et de cuisine, acheteurs de cadeaux. Basé sur la synthèse SEO (docs/seo-passe2-synthese.md), pas sur un document de stratégie.
 - Les "3 piliers : mémoire, transmission, humour" du plan sont une proposition du dépôt, pas une décision Notion.
+
+## Boutique Spreadshop (information fournie par le porteur du projet, 10/12/2026)
+
+- Identifiant de boutique Spreadshop : 1603236 (information publique, non secrète).
+- URL : https://adn-pied-noir.myspreadshop.fr/
+- Intégration prévue : plugin WordPress officiel Spreadshop (gratuit) avec le shortcode [spreadshop] sur la page Boutique. À tester sur WordPress 7.2 avant toute installation en production (les sources consultées datent en partie de 2019).
+- Non vérifié depuis le conteneur : l'URL de la boutique répond HTTP 403 aux requêtes automatisées (protection côté hébergeur ou proxy). Existence, contenu et réglages de la boutique à confirmer par le porteur du projet.
+- À confirmer : vendeur de référence, conditions générales de vente et retours fournis par Spreadshirt ou à rédiger, déclaration des cookies tiers dans CookieAdmin.
