@@ -1,0 +1,10 @@
+{"source":"DataForSEO dataforseo_labs_google_keyword_overview","date":"2026-12-10","location":"France","language":"fr","note":"Reponse condensee. 45 mots-cles envoyes, 8 renvoyes. Les 37 autres sont absents de la base (pas de donnee).","items":[
+{"keyword":"pied noir","search_volume":8100,"cpc":0.23,"competition_level":"LOW","keyword_difficulty":null,"intent":"informational","detected_language":"fr"},
+{"keyword":"origine pied noir","search_volume":720,"cpc":0.11,"competition_level":"LOW","keyword_difficulty":1,"intent":"informational","detected_language":"fr"},
+{"keyword":"kémia","search_volume":1900,"cpc":null,"competition_level":"LOW","keyword_difficulty":null,"intent":"informational","detected_language":"hu","is_another_language":true},
+{"keyword":"calentita","search_volume":260,"cpc":null,"competition_level":"LOW","keyword_difficulty":null,"intent":"informational","detected_language":"es","is_another_language":true},
+{"keyword":"pataouète","search_volume":260,"cpc":null,"competition_level":"LOW","keyword_difficulty":null,"intent":"informational","detected_language":"fr","avg_backlinks_referring_domains":64.1},
+{"keyword":"humour pied noir","search_volume":20,"cpc":null,"competition_level":"LOW","keyword_difficulty":52,"intent":"informational","detected_language":"fr"},
+{"keyword":"t shirt oran","search_volume":70,"cpc":0.15,"competition_level":"HIGH","keyword_difficulty":null,"intent":"transactional","detected_language":"en","is_another_language":true},
+{"keyword":"t shirt constantine","search_volume":10,"cpc":0.17,"competition_level":"HIGH","keyword_difficulty":null,"intent":"informational","detected_language":"en","is_another_language":true}
+]}
